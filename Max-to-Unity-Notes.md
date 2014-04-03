@@ -16,3 +16,10 @@ Set Normals to Calculate
 
 Top level object = empty gameobject with name = to exported file name
 
+mesh colliders are stupid
+
+they cannot be animated
+
+you have to attach a shape collider to a bone, and build up the shape using primitives
+
+dumb, i know.
