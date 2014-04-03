@@ -25,3 +25,5 @@ you have to attach a shape collider to a bone, and build up the shape using prim
 dumb, i know.
 
 created a fbx exporter preset in max, called "Unity"
+
+because of the stupid way that mesh colliders work in order to do things like the toy chest you need two models and create a prefab inside of unity
